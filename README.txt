@@ -1,34 +1,18 @@
-Сайт по проекту «Какие профессии может заменить автоматизация».
-Проект по теории вероятностей. Данные: Frey & Osborne (2017) и BLS, файл в папке data.
+Website for the project 'Which professions can be replaced by automation'. A project on probability theory. Data: Frey & Osborne (2017) and BLS, file in the data folder.
 
-Как запустить
+How to run
 
-1. Нужен Python 3.10 или новее.
-2. В папке проекта выполнить:
-       pip install -r requirements.txt
-3. Затем:
-       streamlit run app.py
-   Если команда streamlit не находится, то так:
-       python -m streamlit run app.py
-4. Сайт откроется в браузере по адресу http://localhost:8501
+What's where
 
-Язык сайта
+app.py — entry point, menu with three pages
+pages/intro.py — 'Introduction' page
+pages/analysis.py — 'Main' page, here are all the calculations and charts
+pages/conclusion.py — 'Conclusion' page
+texts.py — all website texts, English and Russian side by side
+i18n.py — language switch
+calc.py — formulas and statistics (without streamlit)
+charts.py — charts
+data/ — original xlsx file
+.streamlit/config.toml — website colors and font
 
-По умолчанию сайт на английском. Переключатель «Language / Язык» стоит в боковом меню слева,
-выбор действует сразу на всех трёх страницах и на графиках.
-
-Что где лежит
-
-app.py                 вход, меню из трёх страниц
-pages/intro.py         страница «Введение»
-pages/analysis.py      страница «Основа», здесь все расчёты и графики
-pages/conclusion.py    страница «Заключение»
-texts.py               все тексты сайта, английский и русский рядом
-i18n.py                переключение языка
-calc.py                формулы и статистика (без streamlit)
-charts.py              графики
-data/                  исходный xlsx-файл
-.streamlit/config.toml цвета и шрифт сайта
-
-Все числа на сайте считаются из xlsx при открытии страницы, вручную в тексте их нет.
-Если заменить файл в папке data на другой с теми же листами и колонками, сайт пересчитается сам.
+All numbers on the site are calculated from the xlsx when the page is opened, none are manually in the text.
